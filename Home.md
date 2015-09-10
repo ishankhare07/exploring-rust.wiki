@@ -40,3 +40,6 @@ Although mentioned before, I'll list out the useful resources and/or tools etc. 
 7. [Rust Never Sleeps: How Mozilla Could Become Cool Again](http://readwrite.com/2015/07/02/mozilla-rust-programming-language-potential), again about the potentials of rust
 8. Words of a long-time rust programmer [A Fresh Look at Rust](http://lucumr.pocoo.org/2014/10/1/a-fresh-look-at-rust/)
 9. [Why is Mozilla developing the Rust language and what are the problem areas for which it is better suited than conventional languages? How does it compare to other system languages?](http://www.quora.com/Why-is-Mozilla-developing-the-Rust-language-and-what-are-the-problem-areas-for-which-it-is-better-suited-than-conventional-languages-How-does-it-compare-to-other-system-languages)
+
+## Embedding/ FFI
+1. Calling rust functions from python code [Dan Callahan - My Python's a little Rust-y - PyCon 2015](https://www.youtube.com/watch?v=3CwJ0MH-4MA)
